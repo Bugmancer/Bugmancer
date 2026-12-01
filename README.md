@@ -19,7 +19,7 @@
 
 🎓 B.Eng. in **Automation** from Southwest Petroleum University (2022.9 ~ 2026.7)
 
-🤖 Member of **"Iron Warriors" Robotics Lab** & **EE Innovation Team**
+🤖 Member of **"Iron Spirit" Robotics Lab** & **EE Innovation Team**
 
 🔭 Working on **embedded robot control, ROS navigation, and intelligent systems**
 
